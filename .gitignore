@@ -5,12 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
+.ipynb_checkpoints/
 
 # Virtual environments
 .venv
 
-# Jupyter notebook checkpoints
-.ipynb_checkpoints/
-
 # Downloaded datasets
-/data
+data/
