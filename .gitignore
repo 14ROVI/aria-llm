@@ -7,6 +7,9 @@ wheels/
 *.egg-info
 .ipynb_checkpoints/
 
+# IDE
+.vscode/
+
 # Virtual environments
 .venv
 

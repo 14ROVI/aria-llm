@@ -16,3 +16,9 @@ environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
 [[tool.uv.index]]
 name = "amd-rocm"
 url = "https://stable.repo.amd.com/rocm/whl-next/"
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pyarrow>=26.0.1",
+]
